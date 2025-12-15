@@ -48,42 +48,42 @@ jobs:
 
       - name: Upload CLI binary (Linux)
         if: matrix.os == 'ubuntu-latest'
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: MediaClassifier-${{ steps.get_version.outputs.VERSION }}-linux
           path: target/release/MediaClassifier
 
       - name: Upload GUI binary (Linux)
         if: matrix.os == 'ubuntu-latest'
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: MediaClassifierGUI-${{ steps.get_version.outputs.VERSION }}-linux
           path: target/release/MediaClassifierGUI
 
       - name: Upload CLI binary (macOS)
         if: matrix.os == 'macos-latest'
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: MediaClassifier-${{ steps.get_version.outputs.VERSION }}-macos
           path: target/release/MediaClassifier
 
       - name: Upload GUI binary (macOS)
         if: matrix.os == 'macos-latest'
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: MediaClassifierGUI-${{ steps.get_version.outputs.VERSION }}-macos
           path: target/release/MediaClassifierGUI
 
       - name: Upload CLI binary (Windows)
         if: matrix.os == 'windows-latest'
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: MediaClassifier-${{ steps.get_version.outputs.VERSION }}-windows
           path: target/release/MediaClassifier.exe
 
       - name: Upload GUI binary (Windows)
         if: matrix.os == 'windows-latest'
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: MediaClassifierGUI-${{ steps.get_version.outputs.VERSION }}-windows
           path: target/release/MediaClassifierGUI.exe

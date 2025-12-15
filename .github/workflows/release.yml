@@ -133,28 +133,28 @@ jobs:
 
       - name: Upload CLI artifact (Linux/macOS)
         if: matrix.os != 'windows-latest'
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: MediaClassifier-${{ steps.get_version.outputs.VERSION }}-${{ matrix.os_name }}
           path: MediaClassifier-${{ steps.get_version.outputs.VERSION }}-${{ matrix.os_name }}.tar.gz
 
       - name: Upload GUI artifact (Linux/macOS)
         if: matrix.os != 'windows-latest'
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: MediaClassifierGUI-${{ steps.get_version.outputs.VERSION }}-${{ matrix.os_name }}
           path: MediaClassifierGUI-${{ steps.get_version.outputs.VERSION }}-${{ matrix.os_name }}.tar.gz
 
       - name: Upload CLI artifact (Windows)
         if: matrix.os == 'windows-latest'
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: MediaClassifier-${{ steps.get_version.outputs.VERSION }}-${{ matrix.os_name }}
           path: MediaClassifier-${{ steps.get_version.outputs.VERSION }}-${{ matrix.os_name }}.zip
 
       - name: Upload GUI artifact (Windows)
         if: matrix.os == 'windows-latest'
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: MediaClassifierGUI-${{ steps.get_version.outputs.VERSION }}-${{ matrix.os_name }}
           path: MediaClassifierGUI-${{ steps.get_version.outputs.VERSION }}-${{ matrix.os_name }}.zip
